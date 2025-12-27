@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+}
+
+.main-img {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    animation: changeBackground 25s infinite ease-in-out;
+  
+}
+
+
+@keyframes changeBackground {
+    0%   { background-image: url(img.jpg); }
+    25%  { background-image: url(img2.jpg); }
+    50% { background-image: url(Ajpg.jpg); }
+    75% { background-image: url(img3.jpg); }
+    100% { background-image: url(img5.jpg); }
+
+}
+
+.logo{
+    width: 400;
+    height: 118px;
+    
+}
+
+.upper{
+    display: flex;
+    padding-top: 30px;
+    justify-content: space-around;
+    align-items: center;
+    
+
+}
+
+.list{
+    display: flex;
+    list-style: none;
+    font-size: 18pt;
+    font-family: "Josefin Sans", serif;
+    align-items: center;
+    
+}
+
+.list a{
+    text-decoration: none;
+    color: white;
+}
+
+.btn{
+    width: 120px;
+    height: 48px;
+    border-radius: 35px;
+    background-color: white;
+    border: none;
+    font-family: "Josefin Sans", serif;
+    font-size: 15pt;
+    cursor: pointer;
+    text-decoration: none;
+    color: green;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}
+
+
+
+.p1{
+    font-family: "Josefin Sans", serif;
+    font-size: 36pt;
+    color: rgb(226, 226, 61)
+
+}
+
+.p2,.p3{
+    font-family: "Josefin Sans", serif;
+    font-size: 58pt;
+    color: white;
+
+}
+li {
+    margin-right: 97px;
+    
+}
+
+nav{
+    display: flex;
+}
+
+.title{
+    padding-top: 250px;
+    justify-content: center;
+    text-align: center;
+}
+
+.info{
+    margin-top: 50px;
+    text-align: center;
+    color: white;
+    width: 40%;
+    font-size: 14pt;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.title2{
+    display: flex;
+    justify-content: center;
+}
+
+
+.title {
+    text-align: center;
+    animation: zoomInOut 2s ease-in-out; /* Add animation to the whole title */
+  }
+  
+  .p1, .p2, .p3 {
+    opacity: 0; /* Start hidden */
+    transform: scale(0.1); /* Start small */
+    animation: zoomInOutText 1.5s ease forwards;
+  }
+  
+  .p1 {
+    animation-delay: 0.2s;
+  }
+  
+  .p2 {
+    animation-delay: 0.4s;
+  }
+  
+  .p3 {
+    animation-delay: 0.6s;
+  }
+  
+  @keyframes zoomInOut {
+    0% {
+      transform: scale(0.1);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.0);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes zoomInOutText {
+    0% {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+
+
+  .title2 {
+    text-align: center;
+    animation: zoomInOut 2s ease-in-out; /* Apply zoomInOut animation to the whole title2 */
+  }
+  
+  .info {
+    opacity: 0; /* Start hidden */
+    transform: scale(0.5); /* Start small */
+    animation: zoomInOutText 1.5s ease forwards;
+    margin-top: 20px; /* Optional: space it from the top */
+  }
+  
+  @keyframes zoomInOut {
+    0% {
+      transform: scale(0.5);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.0);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes zoomInOutText {
+    0% {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+
+  .list {
+    list-style: none;
+    display: flex;
+    gap: 20px; /* Adjust spacing between menu items */
+}
+
+.list li {
+    position: relative;
+}
+
+.list a {
+    text-decoration: none;
+    font-size: 16pt;
+    font-family: "Josefin Sans", serif;
+    color: white;
+    position: relative;
+    padding: 5px 0;
+}
+
+.list a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 3px;
+    background-color: rgb(113, 113, 238);
+    transition: width 0.3s ease-in-out;
+}
+
+.list a:hover::after {
+    width: 100%;
+}

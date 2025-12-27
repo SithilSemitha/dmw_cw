@@ -1,0 +1,132 @@
+.bg{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    animation: changeBackground 25s infinite ease-in-out;
+}
+
+@keyframes changeBackground {
+    0%   { background-image: url(l6.jpg); }
+    25%  { background-image: url(l8.jpg); }
+    50% { background-image: url(l2.jpeg); }
+    75% { background-image: url(l5.jpg); }
+    100% { background-image: url(l3.jpeg); }
+}
+
+*{
+    margin: 0;
+    font-family: "Josefin Sans", serif;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    font-size: 20px;
+    
+}
+
+ul a{
+    text-decoration: none;
+    color: white;
+    margin: 50px;
+}
+
+.flex-upper{
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.logo{
+    width: 400;
+    height: 130px;
+    
+}
+
+.batch-logo{
+    width: 116.91px;
+    height: 130px;
+}
+
+.login-img{
+    width: 230px;
+    height: 100px;
+}
+
+.fb, .insta, .x{
+    width: 28px;
+    height: 28px;
+}
+
+.flex-down{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid 1px;
+    border-radius: 35px;
+    width: 23%;
+    background-color: white;
+}
+
+.border{
+    display: flex;
+    justify-content: center;
+    height: 77%;
+
+}
+
+.login{
+    margin: 25px;
+    font-size: 34px;
+}
+
+input{
+    width: 256px;
+    height: 42px;
+    border-radius: 14px;
+    margin: 12px;
+    border: solid 1px;
+    border-color: rgb(196, 192, 192);
+    
+}
+
+button{
+    width: 256px;
+    height: 42px;
+    border-radius: 34px;
+    margin: 10px;
+    margin-bottom: 30px;
+    border: none;
+    background-color: rgb(34, 173, 34);
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+
+
+}
+
+button a{
+    color: white;
+    text-decoration: none;
+    font-size: 18pt;
+}
+
+select{
+    width: 100px;
+    height: 42px;
+    border-radius: 14px;
+    margin: 12px;
+    border: none;
+
+}
+
+
+
+.follow-span{
+    margin: 15px;
+    padding-top: 30px;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signup.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+     </style>
+
+     <script type="text/javascript">
+
+        function sign()
+        {
+
+        var type = document.getElementById('txttype').value;
+        var username = document.getElementById('txtusername').value;
+        var password = document.getElementById('txtpassword').value;
+
+        }
+
+
+
+     </script>
+
+  
+</head>
+<body>
+
+    <form action="signup.php" method="post">
+
+        <div class="bg">
+
+            <div class="flex-upper">
+    
+                <img src="01.png" alt="" class="logo">
+    
+                <nav>
+                    <ul>
+                        <li><a href="../Home/home.html">Home</a></li>
+                        <li><a href="../About Us/About Us.html">About Us</a></li>
+                        <li><a href="../Contact Us/contact.html">Contact Us</a></li>
+                        <li><a href="../Sports/sports.html">Sports</a></li>
+                        <li><a href="../News/News.html">News & Events</a></li>
+                    </ul>
+                </nav>
+    
+                <img src="batch-logo.png" alt="" class="batch-logo">
+    
+            </div>
+          
+            <div class="border">
+    
+                <div class="flex-down">
+                    
+                    <img src="login-img.png" alt="" class="login-img">
+        
+                    <label for="" class="login">SIGN UP</label>
+                    
+                    <select name="txttype" id="" class="select">
+                        <option value="Signup Type">Signup Type</option>
+                        <option value="Student">Student</option>
+                        <option value="Teacher">Teacher</option>
+                    </select>
+        
+                    
+                    <input type="email" placeholder="Email" name="txtusername">
+                    <input type="password" placeholder="Password" name="txtpass">
+                    <input type="password" placeholder="Confrm Passowrd" name="txtconfirmpass">
+        
+                    <button name="signupbtn">Sign Up</a></button>
+
+                
+        
+                    <div class="span">
+        
+                        <span class="signup-span">Already have an account <a href="Login.php">Login</a></span>
+                        
+                    </div>
+        
+                    <span class="follow-span">Follow us</span>
+        
+                    <div class="social-media">
+                        <a href=""><img src="communication.png" alt="" class="fb"></a>
+                        <a href=""><img src="instagram.png" alt="" class="insta"></a>
+                        <a href=""><img src="twitter.png" alt="" class="x"></a>
+                    </div>
+        
+                </div>
+    
+            </div>
+            
+        </div>
+    
+    </form>
+
+</body>
+</html>
